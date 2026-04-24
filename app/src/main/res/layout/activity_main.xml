@@ -38,15 +38,16 @@
             android:text="@string/vvod"
             android:textSize="14dp"
             android:textStyle="italic"
+            android:contentDescription="Кнопка удаления элемента"
             android:layout_marginTop="65dp"
             android:layout_marginLeft="57dp"
             />
 
 
         <EditText
-
+            android:id="@+id/login_main"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="50dp"
             android:text="@string/log"
             android:textStyle="bold"
             android:layout_marginTop="14dp"
@@ -54,9 +55,9 @@
             />
 
         <EditText
-            android:id="@+id/login_main"
+            android:id="@+id/password"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="50dp"
             android:text="@string/pass"
             android:textStyle="bold"
             android:layout_marginTop="14dp"

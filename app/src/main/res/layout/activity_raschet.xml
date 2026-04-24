@@ -30,8 +30,8 @@
 
 
         <EditText
-            android:layout_width="160dp"
-            android:layout_height="35dp"
+            android:layout_width="161dp"
+            android:layout_height="50dp"
             android:text="@string/countmetr"
             android:textStyle="bold"
             android:textSize="12dp"
